@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "645035349874",
+    "project_id": "smartclasses-c8421",
+    "storage_bucket": "smartclasses-c8421.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645035349874:android:b9999eaf4bccb6596defeb",
+        "android_client_info": {
+          "package_name": "com.example.smartclasses"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWdVUcxRtaQ6UcKS8JZ_t3YNBvtNI8I5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
